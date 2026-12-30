@@ -1,0 +1,10 @@
+{
+  "name": "successful-scholar-tutoring",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-worker.mjs",
+    "test": "node scripts/build-worker.mjs && node scripts/test-worker.mjs",
+    "dev": "node scripts/dev-worker.mjs"
+  }
+}
